@@ -23,3 +23,26 @@
 ├── file_info.txt       # بيانات وتفاصيل الإصدار للبرنامج (Version Info)
 ├── Data_Filter_Tool.spec # ملف إعدادات التجميع باستخدام PyInstaller
 └── app_icon.ico        # أيقونة البرنامج
+---
+## 🛠️ المتطلبات (Requirements)
+يتطلب التشغيل والمراجعة وجود Python 3.x بالإضافة إلى المكتبات التالية:
+```text
+pip install pandas openpyxl pillow pyinstaller
+
+----
+## 🚀 طريقة التشغيل والبناء
+
+-**1. تشغيل التطبيق برمجياً:**
+``` text
+python gui_app.py
+-**2. إنشاء الأيقونة:**
+```text
+python make_icon.py
+-**3. بناء ملف EXE تنفيذي:**
+```text
+pyinstaller Data_Filter_Tool.spec
+##👨‍💻 التطوير والحقوق
+**إعداد وتصميم: ** عامر هندى
+**البريد الإلكتروني:** amer.hendy@yahoo.com
+**الشركة / الجهة:**Office Management Systems
+**الحقوق:** جميع الحقوق محفوظة © 2026
